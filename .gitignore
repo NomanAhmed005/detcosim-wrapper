@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# DetCoSimWrapper runtime output
+DetCoSimWrapper/logs/
+_data/results/
+*.runlog
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+.vs/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~

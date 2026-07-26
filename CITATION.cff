@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "DetCoSimWrapper"
+type: software
+version: "1.0.0"
+authors:
+  - name: "DetCoSimWrapper contributors"
+abstract: >-
+  A deterministic co-simulation workload generator for reproducible
+  performance evaluation of Kafka-compatible messaging architectures
+  in DaceDSX.
+keywords:
+  - co-simulation
+  - DaceDSX
+  - Apache Kafka
+  - KRaft
+  - Redpanda
+  - reproducible benchmarking
+license: Apache-2.0

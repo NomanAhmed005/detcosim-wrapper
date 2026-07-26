@@ -1,0 +1,208 @@
+{
+  "scenarioID": "detcosim_w6_s50_b50_e10_p10240",
+  "domainReferences": {},
+  "simulationStart": 0,
+  "simulationEnd": 50,
+  "execution": {
+    "randomSeed": 42,
+    "constraints": "",
+    "priority": 0,
+    "syncedParticipants": 6
+  },
+  "buildingBlocks": [
+    {
+      "instanceID": "W0",
+      "type": "DetCoSimWrapper",
+      "layer": "benchmark",
+      "domain": "synthetic",
+      "stepLength": 1,
+      "parameters": {
+        "wrapper_id": "W0",
+        "role": "coordinator",
+        "num_steps": "50",
+        "base_messages": "50",
+        "extra_messages": "10",
+        "payload_size_bytes": "10240",
+        "seed": "42",
+        "coordinator_id": "W0",
+        "monitor_id": "W5",
+        "module_ids": "[\"W1\", \"W2\", \"W3\", \"W4\"]",
+        "input_topics": "[\"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.result.W1.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.result.W2.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.result.W3.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.result.W4.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W1.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W2.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W3.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W4.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W5.W0\"]",
+        "output_topics": "[\"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.request.W0.W1\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.request.W0.W2\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.request.W0.W3\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.request.W0.W4\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.state_update.W0.W1\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.state_update.W0.W2\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.state_update.W0.W3\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.state_update.W0.W4\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.result.W0.W5\"]",
+        "message_schema": "AvroSchemas/DetCoSimMsg.avsc",
+        "receive_timeout_sec": "120.0",
+        "protocol": "detcosim_fixed_6_request_measurement_state_result_ack"
+      },
+      "resources": {},
+      "results": {},
+      "synchronized": true,
+      "isExternal": false,
+      "responsibilities": [
+        "W0"
+      ],
+      "observers": []
+    },
+    {
+      "instanceID": "W1",
+      "type": "DetCoSimWrapper",
+      "layer": "benchmark",
+      "domain": "synthetic",
+      "stepLength": 1,
+      "parameters": {
+        "wrapper_id": "W1",
+        "role": "module",
+        "num_steps": "50",
+        "base_messages": "50",
+        "extra_messages": "10",
+        "payload_size_bytes": "10240",
+        "seed": "42",
+        "coordinator_id": "W0",
+        "monitor_id": "W5",
+        "module_ids": "[\"W1\", \"W2\", \"W3\", \"W4\"]",
+        "input_topics": "[\"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.request.W0.W1\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.state_update.W0.W1\"]",
+        "output_topics": "[\"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.result.W1.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.measurement.W1.W5\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W1.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W1.W5\"]",
+        "message_schema": "AvroSchemas/DetCoSimMsg.avsc",
+        "receive_timeout_sec": "120.0",
+        "protocol": "detcosim_fixed_6_request_measurement_state_result_ack"
+      },
+      "resources": {},
+      "results": {},
+      "synchronized": true,
+      "isExternal": false,
+      "responsibilities": [
+        "W1"
+      ],
+      "observers": []
+    },
+    {
+      "instanceID": "W2",
+      "type": "DetCoSimWrapper",
+      "layer": "benchmark",
+      "domain": "synthetic",
+      "stepLength": 1,
+      "parameters": {
+        "wrapper_id": "W2",
+        "role": "module",
+        "num_steps": "50",
+        "base_messages": "50",
+        "extra_messages": "10",
+        "payload_size_bytes": "10240",
+        "seed": "42",
+        "coordinator_id": "W0",
+        "monitor_id": "W5",
+        "module_ids": "[\"W1\", \"W2\", \"W3\", \"W4\"]",
+        "input_topics": "[\"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.request.W0.W2\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.state_update.W0.W2\"]",
+        "output_topics": "[\"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.result.W2.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.measurement.W2.W5\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W2.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W2.W5\"]",
+        "message_schema": "AvroSchemas/DetCoSimMsg.avsc",
+        "receive_timeout_sec": "120.0",
+        "protocol": "detcosim_fixed_6_request_measurement_state_result_ack"
+      },
+      "resources": {},
+      "results": {},
+      "synchronized": true,
+      "isExternal": false,
+      "responsibilities": [
+        "W2"
+      ],
+      "observers": []
+    },
+    {
+      "instanceID": "W3",
+      "type": "DetCoSimWrapper",
+      "layer": "benchmark",
+      "domain": "synthetic",
+      "stepLength": 1,
+      "parameters": {
+        "wrapper_id": "W3",
+        "role": "module",
+        "num_steps": "50",
+        "base_messages": "50",
+        "extra_messages": "10",
+        "payload_size_bytes": "10240",
+        "seed": "42",
+        "coordinator_id": "W0",
+        "monitor_id": "W5",
+        "module_ids": "[\"W1\", \"W2\", \"W3\", \"W4\"]",
+        "input_topics": "[\"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.request.W0.W3\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.state_update.W0.W3\"]",
+        "output_topics": "[\"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.result.W3.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.measurement.W3.W5\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W3.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W3.W5\"]",
+        "message_schema": "AvroSchemas/DetCoSimMsg.avsc",
+        "receive_timeout_sec": "120.0",
+        "protocol": "detcosim_fixed_6_request_measurement_state_result_ack"
+      },
+      "resources": {},
+      "results": {},
+      "synchronized": true,
+      "isExternal": false,
+      "responsibilities": [
+        "W3"
+      ],
+      "observers": []
+    },
+    {
+      "instanceID": "W4",
+      "type": "DetCoSimWrapper",
+      "layer": "benchmark",
+      "domain": "synthetic",
+      "stepLength": 1,
+      "parameters": {
+        "wrapper_id": "W4",
+        "role": "module",
+        "num_steps": "50",
+        "base_messages": "50",
+        "extra_messages": "10",
+        "payload_size_bytes": "10240",
+        "seed": "42",
+        "coordinator_id": "W0",
+        "monitor_id": "W5",
+        "module_ids": "[\"W1\", \"W2\", \"W3\", \"W4\"]",
+        "input_topics": "[\"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.request.W0.W4\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.state_update.W0.W4\"]",
+        "output_topics": "[\"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.result.W4.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.measurement.W4.W5\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W4.W0\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W4.W5\"]",
+        "message_schema": "AvroSchemas/DetCoSimMsg.avsc",
+        "receive_timeout_sec": "120.0",
+        "protocol": "detcosim_fixed_6_request_measurement_state_result_ack"
+      },
+      "resources": {},
+      "results": {},
+      "synchronized": true,
+      "isExternal": false,
+      "responsibilities": [
+        "W4"
+      ],
+      "observers": []
+    },
+    {
+      "instanceID": "W5",
+      "type": "DetCoSimWrapper",
+      "layer": "benchmark",
+      "domain": "synthetic",
+      "stepLength": 1,
+      "parameters": {
+        "wrapper_id": "W5",
+        "role": "monitor",
+        "num_steps": "50",
+        "base_messages": "50",
+        "extra_messages": "10",
+        "payload_size_bytes": "10240",
+        "seed": "42",
+        "coordinator_id": "W0",
+        "monitor_id": "W5",
+        "module_ids": "[\"W1\", \"W2\", \"W3\", \"W4\"]",
+        "input_topics": "[\"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.measurement.W1.W5\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.measurement.W2.W5\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.measurement.W3.W5\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.measurement.W4.W5\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.result.W0.W5\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W1.W5\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W2.W5\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W3.W5\", \"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W4.W5\"]",
+        "output_topics": "[\"provision.simulation.detcosim_w6_s50_b50_e10_p10240.benchmark.ack.W5.W0\"]",
+        "message_schema": "AvroSchemas/DetCoSimMsg.avsc",
+        "receive_timeout_sec": "120.0",
+        "protocol": "detcosim_fixed_6_request_measurement_state_result_ack"
+      },
+      "resources": {},
+      "results": {},
+      "synchronized": true,
+      "isExternal": false,
+      "responsibilities": [
+        "W5"
+      ],
+      "observers": []
+    }
+  ],
+  "translators": [],
+  "projectors": []
+}

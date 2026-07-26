@@ -1,0 +1,25 @@
+{
+  "namespace": "eu.fau.cs7.daceDS.datamodel",
+  "type": "record",
+  "name": "DetCoSimMsg",
+  "fields": [
+    {"name": "scenario_id", "type": "string"},
+    {"name": "wrapper_id", "type": "string"},
+    {"name": "source", "type": "string"},
+    {"name": "destination", "type": "string"},
+    {"name": "stream", "type": "string"},
+    {"name": "kind", "type": "string"},
+    {"name": "phase", "type": "long"},
+    {"name": "step", "type": "long"},
+    {"name": "message_index", "type": "long"},
+    {"name": "messages_this_step", "type": "long"},
+    {"name": "input_checksum", "type": "long"},
+    {"name": "output_checksum", "type": "long"},
+    {"name": "local_state", "type": "long"},
+    {"name": "aggregate_checksum", "type": "long"},
+    {"name": "payload_size_bytes", "type": "long"},
+    {"name": "seed", "type": "long"},
+    {"name": "deterministic_time_ms", "type": "long"},
+    {"name": "payload", "type": "string"}
+  ]
+}
