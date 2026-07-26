@@ -3,8 +3,10 @@ message: "If you use this software, please cite it using the metadata in this fi
 title: "DetCoSimWrapper"
 type: software
 version: "1.0.0"
+date-released: 2026-07-26
+repository-code: "https://github.com/NomanAhmed005/detcosim-wrapper"
 authors:
-  - name: "DetCoSimWrapper contributors"
+  - name: "Noman Ahmed"
 abstract: >-
   A deterministic co-simulation workload generator for reproducible
   performance evaluation of Kafka-compatible messaging architectures
